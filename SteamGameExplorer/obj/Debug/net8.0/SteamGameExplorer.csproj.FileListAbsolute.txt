@@ -1,0 +1,28 @@
+C:\Users\Jeff\source\repos\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.exe
+C:\Users\Jeff\source\repos\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.deps.json
+C:\Users\Jeff\source\repos\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.runtimeconfig.json
+C:\Users\Jeff\source\repos\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.dll
+C:\Users\Jeff\source\repos\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.pdb
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.dll
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\refint\SteamGameExplorer.dll
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.pdb
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\SteamGameExplorer\obj\Debug\net8.0\ref\SteamGameExplorer.dll
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.exe
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.deps.json
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.runtimeconfig.json
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.dll
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\bin\Debug\net8.0\SteamGameExplorer.pdb
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.dll
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\refint\SteamGameExplorer.dll
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.pdb
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\SteamGameExplorer.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\Steam Game Explorer App Folder\SteamGameExplorer\obj\Debug\net8.0\ref\SteamGameExplorer.dll
